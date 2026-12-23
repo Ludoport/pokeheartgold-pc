@@ -177,6 +177,7 @@ if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
         -include platform_pc_prefix.h
         -fsigned-char                 # MWCC: -char signed
         -fms-extensions
+        -fpack-struct=4               # DS layout: 64-bit members on 4-byte boundaries (save format)
         -fno-strict-aliasing          # DS code type-puns freely
         -fwrapv                       # and relies on 2's complement wrap-around
         -Wno-unknown-pragmas          # #pragma force_active/opt_*/unused
